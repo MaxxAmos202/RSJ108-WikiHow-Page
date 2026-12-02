@@ -1,10 +1,20 @@
-# RSJ108
+# How to Start A Podcast
 An Instruction Challenge for JOUR 108  
 
 Reynolds School of Journalism  
 University of Nevada, Reno
 
 
-1. Open index.html.
+1. 
 
-2. Edit according to the instructions within the file.
+2. 
+
+3. 
+
+4. 
+
+5. 
+
+6. 
+
+7. 
