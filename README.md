@@ -5,7 +5,7 @@ A JOUR 108 how-to guide
 University of Nevada, Reno
 
 
-1. Find out what you're passionate for, how you want the podcast formatted, and what segments will keep your viewers attention
+1. Find out what you're passionate about, how you want the podcast formatted, and what segments will keep your viewers' attention
 
 2. Find a set-up, platform, and software you want to use for your episodes
 
@@ -13,5 +13,5 @@ University of Nevada, Reno
 
 4. Plan and finalize your final script for your first official episode
 
-5. Record, Edit, and Publish
+5. Record, Edit, and Publish the Episode
 
